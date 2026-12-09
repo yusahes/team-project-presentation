@@ -48,7 +48,7 @@ By the end of this presentation, learners will be able to:
 - **Andrii Kryvonosiuk (79756):** Designed Part 2 covering Supabase and Backend-as-a-Service (Slides 11–20), prepared SQL/RLS policy examples, REST API request/response walkthroughs, and architecture comparison scenarios, wrote Speaker Notes for Part 2, and recorded Part 2 of the video presentation.
 
 ## Repository Structure
-- `MVC-Layered-Architecture-and-Supabase.pptx` — Complete editable PowerPoint presentation with detailed speaker notes.
+- `MVC-Layered-Architecture-and-Supabase.pptx` - Complete editable PowerPoint presentation with detailed speaker notes.
 - `README.md` - Team information, student IDs, outline, individual contributions, and submission links.
 
 ## Sources & References
