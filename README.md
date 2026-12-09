@@ -7,7 +7,7 @@
 ## Submission Links
 - **GitHub Repository:** `https://github.com/yusahes/team-project-presentation`
 - **YouTube Recording:** `https://youtu.be/qDCmN4e74n0`
-- **PowerPoint Presentation (.pptx):** `https://github.com/yusahes/team-project-presentation/blob/main/MVC-Layered-Architecture-and-Supabase.pptx`
+- **PowerPoint Presentation (.pptx):** `https://github.com/yusahes/team-project-presentation/blob/main/MVC-Layered-Architecture-and-Supabase-v4.pptx`
 
 ## Overview & Learning Objectives
 This presentation combines two foundational software engineering topics (**B03: MVC and Layered Architecture** and **B05: Supabase and Backend-as-a-Service**) to explain how modern web applications are structured, built, and scaled.
