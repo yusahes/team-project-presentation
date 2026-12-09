@@ -6,7 +6,7 @@
 
 ## Submission Links
 - **GitHub Repository:** `https://github.com/yusahes/team-project-presentation`
-- **YouTube Recording:** `https://youtu.be/TODO_ADD_YOUTUBE_LINK`
+- **YouTube Recording:** `https://youtu.be/qDCmN4e74n0`
 - **PowerPoint Presentation (.pptx):** `https://github.com/yusahes/team-project-presentation/blob/main/MVC-Layered-Architecture-and-Supabase.pptx`
 
 ## Overview & Learning Objectives
