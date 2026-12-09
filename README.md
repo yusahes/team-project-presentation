@@ -57,3 +57,7 @@ By the end of this presentation, learners will be able to:
 - Spring Framework Documentation — *Web MVC & Layered Design*: https://docs.spring.io/
 - Supabase Official Documentation — *Architecture, Auth, RLS & PostgREST*: https://supabase.com/docs
 - PostgreSQL Official Documentation — *Row Security Policies*: https://www.postgresql.org/docs/
+
+## Video Presentation (40+ min)
+- **Watch on YouTube:** https://youtu.be/ВАШ_ID_ВИДЕО
+- **Slides file:** [MVC-Layered-Architecture-and-Supabase-v4.pptx](./MVC-Layered-Architecture-and-Supabase-v4.pptx)
