@@ -59,5 +59,5 @@ By the end of this presentation, learners will be able to:
 - PostgreSQL Official Documentation - *Row Security Policies*: https://www.postgresql.org/docs/
 
 ## Video Presentation (40+ min)
-- **Watch on YouTube:** https://youtu.be/ВАШ_ID_ВИДЕО
+- **Watch on YouTube:** https://youtu.be/qDCmN4e74n0
 - **Slides file:** [MVC-Layered-Architecture-and-Supabase-v4.pptx](./MVC-Layered-Architecture-and-Supabase-v4.pptx)
