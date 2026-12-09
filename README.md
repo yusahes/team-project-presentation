@@ -1,8 +1,8 @@
 # B03 & B05 – Modern Web Application Architecture: MVC, Layered Design, and Supabase (BaaS)
 
 ## Authors & Team Members
-- **Daria Dolzhenko** — Student ID: `79825` (Proposed Topic: `B03 – MVC and Layered Architecture`)
-- **Andrii Kryvonosiuk** — Student ID: `79756` (Proposed Topic: `B05 – Supabase and Backend-as-a-Service`)
+- **Daria Dolzhenko** - Student ID: `79825` (Proposed Topic: `B03 – MVC and Layered Architecture`)
+- **Andrii Kryvonosiuk** - Student ID: `79756` (Proposed Topic: `B05 – Supabase and Backend-as-a-Service`)
 
 ## Submission Links
 - **GitHub Repository:** `https://github.com/yusahes/team-project-presentation`
@@ -49,14 +49,14 @@ By the end of this presentation, learners will be able to:
 
 ## Repository Structure
 - `MVC-Layered-Architecture-and-Supabase.pptx` — Complete editable PowerPoint presentation with detailed speaker notes.
-- `README.md` — Team information, student IDs, outline, individual contributions, and submission links.
+- `README.md` - Team information, student IDs, outline, individual contributions, and submission links.
 
 ## Sources & References
 - Martin Fowler, *Patterns of Enterprise Application Architecture* (Addison-Wesley).
 - Mark Richards, *Software Architecture Patterns* (O'Reilly Media).
-- Spring Framework Documentation — *Web MVC & Layered Design*: https://docs.spring.io/
-- Supabase Official Documentation — *Architecture, Auth, RLS & PostgREST*: https://supabase.com/docs
-- PostgreSQL Official Documentation — *Row Security Policies*: https://www.postgresql.org/docs/
+- Spring Framework Documentation - *Web MVC & Layered Design*: https://docs.spring.io/
+- Supabase Official Documentation - *Architecture, Auth, RLS & PostgREST*: https://supabase.com/docs
+- PostgreSQL Official Documentation - *Row Security Policies*: https://www.postgresql.org/docs/
 
 ## Video Presentation (40+ min)
 - **Watch on YouTube:** https://youtu.be/ВАШ_ID_ВИДЕО
